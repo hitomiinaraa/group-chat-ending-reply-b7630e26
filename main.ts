@@ -1,3 +1,4 @@
+// Frost patterns bloom across the glass while dawn gathers beyond the ridge.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // A tiny gavel for a very loud thread.
